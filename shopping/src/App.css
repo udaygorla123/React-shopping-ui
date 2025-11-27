@@ -1,0 +1,84 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.headersection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;   /* IMPORTANT: Keeps all items on the same line */
+  padding: 10px;
+  background-color: rgb(132, 41, 128);
+  color:white;
+  padding-top:20px;
+}
+
+/* Left section */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Center (menu) */
+.center {
+  display: flex;
+  justify-content: center;
+}
+
+.center ul {
+  display: flex;
+  gap: 20px;
+}
+
+.center ul li {
+  list-style: none;
+}
+
+/* Search */
+.search {
+  display: flex;
+  align-items: center;
+}
+.search input{
+  padding:10px;
+  width:20rem;
+  border-radius:5px;
+  margin-left: -150px;
+}
+
+/* Right section */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 10px;
+}
+
+.bannerBox {
+  margin: 10px 0;
+}
+
+.bannerBox img {
+  width: 100%;
+}
+ .menImages{
+  display: flex;
+  gap:10px;
+
+ }
+ .menImages img{
+  width:200px;
+  height:200px;
+ }
+ .womenImages{
+  display: flex;
+  gap:10px;
+ }
+ .womenImages img{
+  width:200px;
+  height:200px;
+ }
